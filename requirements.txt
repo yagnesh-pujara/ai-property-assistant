@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+psycopg[binary]
+psycopg-pool
+pgvector
+fastembed
+pypdf
+fpdf2
+langgraph
+langchain-openai
+langgraph-checkpoint-postgres
+mangum

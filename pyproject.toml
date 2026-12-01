@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "integration: needs the local Postgres database running",
+    "llm: calls the real LLM and costs money; run manually",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
