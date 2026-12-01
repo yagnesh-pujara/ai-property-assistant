@@ -1,0 +1,802 @@
+[
+  {
+    "id": "PL-001",
+    "title": "2 BHK Apartment in Baner",
+    "locality": "Baner",
+    "price_inr": 12800000,
+    "bhk": 2,
+    "area_sqft": 1030,
+    "floor": 12,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "24x7 security",
+      "indoor games room",
+      "gym",
+      "pet park",
+      "jogging track",
+      "rainwater harvesting",
+      "swimming pool"
+    ],
+    "possession": "resale - ready to move",
+    "description": "Semi-furnished 2 BHK of 1030 sq ft on floor 12, minutes from Mumbai-Bangalore Highway. Highlights: society with low maintenance charges; corner unit with cross ventilation. Status: resale - ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-002",
+    "title": "1 BHK Apartment in Wakad",
+    "locality": "Wakad",
+    "price_inr": 4600000,
+    "bhk": 1,
+    "area_sqft": 565,
+    "floor": 12,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "indoor games room",
+      "24x7 security",
+      "swimming pool",
+      "children's play area"
+    ],
+    "possession": "resale - ready to move",
+    "description": "Semi-furnished 1 BHK of 565 sq ft on floor 12, close to Dange Chowk. Highlights: corner unit with cross ventilation; society with low maintenance charges. Status: resale - ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-003",
+    "title": "2 BHK Apartment in Hinjewadi",
+    "locality": "Hinjewadi",
+    "price_inr": 7700000,
+    "bhk": 2,
+    "area_sqft": 1030,
+    "floor": 6,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "pet park",
+      "co-working lounge",
+      "solar water heating",
+      "swimming pool",
+      "EV charging"
+    ],
+    "possession": "ready to move",
+    "description": "Fully furnished 2 BHK of 1030 sq ft on floor 6, close to Blue Ridge. Highlights: quiet, away from the main road; large balcony with hill view. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-004",
+    "title": "4 BHK Apartment in Kharadi",
+    "locality": "Kharadi",
+    "price_inr": 26200000,
+    "bhk": 4,
+    "area_sqft": 2135,
+    "floor": 3,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "co-working lounge",
+      "power backup",
+      "indoor games room",
+      "gym"
+    ],
+    "possession": "ready to move",
+    "description": "Semi-furnished 4 BHK of 2135 sq ft on floor 3, near World Trade Center Pune. Highlights: Vastu-compliant layout; east-facing with good morning light. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-005",
+    "title": "3 BHK Apartment in Aundh",
+    "locality": "Aundh",
+    "price_inr": 20100000,
+    "bhk": 3,
+    "area_sqft": 1355,
+    "floor": 18,
+    "parking": null,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "children's play area",
+      "co-working lounge",
+      "jogging track",
+      "lift",
+      "solar water heating"
+    ],
+    "possession": "ready to move",
+    "description": "Unfurnished 3 BHK of 1355 sq ft on floor 18, near Westend Mall. Highlights: garden-facing living room; large balcony with hill view. Status: ready to move. Parking details to be confirmed with the society."
+  },
+  {
+    "id": "PL-006",
+    "title": "3 BHK Apartment in Hadapsar",
+    "locality": "Hadapsar",
+    "price_inr": 11500000,
+    "bhk": 3,
+    "area_sqft": 1525,
+    "floor": 6,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "lift",
+      "EV charging",
+      "senior citizen garden",
+      "power backup",
+      "children's play area",
+      "clubhouse",
+      "rainwater harvesting"
+    ],
+    "possession": "ready to move",
+    "description": "Unfurnished 3 BHK of 1525 sq ft on floor 6, near Magarpatta City. Highlights: garden-facing living room; corner unit with cross ventilation. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-007",
+    "title": "3 BHK Apartment in Viman Nagar",
+    "locality": "Viman Nagar",
+    "price_inr": 21900000,
+    "bhk": 3,
+    "area_sqft": 1595,
+    "floor": 18,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "swimming pool",
+      "lift",
+      "solar water heating",
+      "EV charging",
+      "jogging track",
+      "rainwater harvesting",
+      "24x7 security"
+    ],
+    "possession": "ready to move",
+    "description": "Fully furnished 3 BHK of 1595 sq ft on floor 18, close to Symbiosis campus. Highlights: recently repainted; east-facing with good morning light. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-008",
+    "title": "2 BHK Apartment in Baner",
+    "locality": "Baner",
+    "price_inr": 12200000,
+    "bhk": 2,
+    "area_sqft": 985,
+    "floor": 17,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "24x7 security",
+      "lift",
+      "clubhouse"
+    ],
+    "possession": "ready to move",
+    "description": "Fully furnished 2 BHK of 985 sq ft on floor 17, minutes from Mumbai-Bangalore Highway. Highlights: garden-facing living room; east-facing with good morning light. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-009",
+    "title": "1 BHK Apartment in Wakad",
+    "locality": "Wakad",
+    "price_inr": 5500000,
+    "bhk": 1,
+    "area_sqft": 675,
+    "floor": 1,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "solar water heating",
+      "co-working lounge",
+      "rainwater harvesting",
+      "EV charging",
+      "children's play area"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Fully furnished 1 BHK of 675 sq ft on floor 1, near Phoenix Mall of the Millennium. Highlights: large balcony with hill view; wooden flooring in the master bedroom. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-010",
+    "title": "3 BHK Apartment in Hinjewadi",
+    "locality": "Hinjewadi",
+    "price_inr": 10600000,
+    "bhk": 3,
+    "area_sqft": 1500,
+    "floor": 3,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "senior citizen garden",
+      "power backup",
+      "indoor games room"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Unfurnished 3 BHK of 1500 sq ft on floor 3, walking distance to Phase 1 IT Park. Highlights: modular kitchen with chimney; Vastu-compliant layout. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-011",
+    "title": "2 BHK Apartment in Kharadi",
+    "locality": "Kharadi",
+    "price_inr": 10700000,
+    "bhk": 2,
+    "area_sqft": 890,
+    "floor": 6,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "indoor games room",
+      "rainwater harvesting",
+      "senior citizen garden"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Semi-furnished 2 BHK of 890 sq ft on floor 6, close to Kharadi bypass. Highlights: large balcony with hill view; large utility area. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-012",
+    "title": "3 BHK Apartment in Aundh",
+    "locality": "Aundh",
+    "price_inr": 22200000,
+    "bhk": 3,
+    "area_sqft": 1560,
+    "floor": 12,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "senior citizen garden",
+      "rainwater harvesting",
+      "indoor games room",
+      "pet park"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Semi-furnished 3 BHK of 1560 sq ft on floor 12, close to Aundh-Baner Road. Highlights: large utility area; Vastu-compliant layout. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-013",
+    "title": "3 BHK Apartment in Hadapsar",
+    "locality": "Hadapsar",
+    "price_inr": 11800000,
+    "bhk": 3,
+    "area_sqft": 1470,
+    "floor": 1,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "swimming pool",
+      "children's play area",
+      "solar water heating",
+      "senior citizen garden",
+      "power backup",
+      "gym"
+    ],
+    "possession": "ready to move",
+    "description": "Fully furnished 3 BHK of 1470 sq ft on floor 1, near Magarpatta City. Highlights: pet-friendly society; recently repainted. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-014",
+    "title": "2 BHK Apartment in Viman Nagar",
+    "locality": "Viman Nagar",
+    "price_inr": 10800000,
+    "bhk": 2,
+    "area_sqft": 885,
+    "floor": 7,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "swimming pool",
+      "gym",
+      "power backup",
+      "senior citizen garden"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Fully furnished 2 BHK of 885 sq ft on floor 7, 10 minutes from Pune Airport. Highlights: recently repainted; Vastu-compliant layout. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-015",
+    "title": "2 BHK Apartment in Baner",
+    "locality": "Baner",
+    "price_inr": 15200000,
+    "bhk": 2,
+    "area_sqft": 1140,
+    "floor": 14,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "children's play area",
+      "indoor games room",
+      "jogging track",
+      "lift",
+      "senior citizen garden",
+      "swimming pool"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Semi-furnished 2 BHK of 1140 sq ft on floor 14, close to Baner-Pashan Link Road. Highlights: corner unit with cross ventilation; quiet, away from the main road. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-016",
+    "title": "3 BHK Apartment in Wakad",
+    "locality": "Wakad",
+    "price_inr": 13100000,
+    "bhk": 3,
+    "area_sqft": 1620,
+    "floor": 18,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "gym",
+      "lift",
+      "pet park"
+    ],
+    "possession": "ready to move",
+    "description": "Unfurnished 3 BHK of 1620 sq ft on floor 18, near Phoenix Mall of the Millennium. Highlights: wooden flooring in the master bedroom; corner unit with cross ventilation. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-017",
+    "title": "3 BHK Apartment in Hinjewadi",
+    "locality": "Hinjewadi",
+    "price_inr": 10700000,
+    "bhk": 3,
+    "area_sqft": 1475,
+    "floor": 1,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "clubhouse",
+      "24x7 security",
+      "jogging track",
+      "children's play area",
+      "swimming pool",
+      "indoor games room"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Fully furnished 3 BHK of 1475 sq ft on floor 1, walking distance to Phase 1 IT Park. Highlights: recently repainted; corner unit with cross ventilation. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-018",
+    "title": "3 BHK Apartment in Kharadi",
+    "locality": "Kharadi",
+    "price_inr": 14200000,
+    "bhk": 3,
+    "area_sqft": 1295,
+    "floor": 13,
+    "parking": null,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "lift",
+      "jogging track",
+      "solar water heating",
+      "children's play area"
+    ],
+    "possession": "ready to move",
+    "description": "Semi-furnished 3 BHK of 1295 sq ft on floor 13, next to EON IT Park. Highlights: society with low maintenance charges; east-facing with good morning light. Status: ready to move. Parking details to be confirmed with the society."
+  },
+  {
+    "id": "PL-019",
+    "title": "2 BHK Apartment in Aundh",
+    "locality": "Aundh",
+    "price_inr": 14100000,
+    "bhk": 2,
+    "area_sqft": 985,
+    "floor": 7,
+    "parking": false,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "lift",
+      "pet park",
+      "solar water heating",
+      "rainwater harvesting",
+      "co-working lounge"
+    ],
+    "possession": "ready to move",
+    "description": "Unfurnished 2 BHK of 985 sq ft on floor 7, on a quiet lane off ITI Road. Highlights: large utility area; garden-facing living room. Status: ready to move. No dedicated car parking; open street parking only."
+  },
+  {
+    "id": "PL-020",
+    "title": "3 BHK Apartment in Hadapsar",
+    "locality": "Hadapsar",
+    "price_inr": 12500000,
+    "bhk": 3,
+    "area_sqft": 1545,
+    "floor": 6,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "pet park",
+      "power backup",
+      "gym"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Fully furnished 3 BHK of 1545 sq ft on floor 6, close to Amanora Mall. Highlights: east-facing with good morning light; pet-friendly society. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-021",
+    "title": "2 BHK Apartment in Viman Nagar",
+    "locality": "Viman Nagar",
+    "price_inr": 12300000,
+    "bhk": 2,
+    "area_sqft": 875,
+    "floor": 4,
+    "parking": false,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "solar water heating",
+      "clubhouse",
+      "swimming pool"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Unfurnished 2 BHK of 875 sq ft on floor 4, close to Symbiosis campus. Highlights: pet-friendly society; corner unit with cross ventilation. Status: under construction - possession Jun 2027. No dedicated car parking; open street parking only."
+  },
+  {
+    "id": "PL-022",
+    "title": "3 BHK Apartment in Baner",
+    "locality": "Baner",
+    "price_inr": 18500000,
+    "bhk": 3,
+    "area_sqft": 1540,
+    "floor": 11,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "EV charging",
+      "gym",
+      "senior citizen garden",
+      "swimming pool",
+      "lift",
+      "indoor games room",
+      "rainwater harvesting"
+    ],
+    "possession": "resale - ready to move",
+    "description": "Fully furnished 3 BHK of 1540 sq ft on floor 11, near Balewadi High Street. Highlights: wooden flooring in the master bedroom; modular kitchen with chimney. Status: resale - ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-023",
+    "title": "4 BHK Villa in Wakad",
+    "locality": "Wakad",
+    "price_inr": 18100000,
+    "bhk": 4,
+    "area_sqft": 2120,
+    "floor": 0,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "clubhouse",
+      "co-working lounge",
+      "solar water heating",
+      "24x7 security",
+      "jogging track",
+      "power backup"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Fully furnished 4 BHK independent villa of 2120 sq ft, close to Dange Chowk. Highlights: corner unit with cross ventilation; east-facing with good morning light. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-024",
+    "title": "3 BHK Apartment in Hinjewadi",
+    "locality": "Hinjewadi",
+    "price_inr": 10400000,
+    "bhk": 3,
+    "area_sqft": 1285,
+    "floor": 15,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "rainwater harvesting",
+      "24x7 security",
+      "clubhouse",
+      "power backup"
+    ],
+    "possession": "ready to move",
+    "description": "Semi-furnished 3 BHK of 1285 sq ft on floor 15, near the upcoming Metro Line 3. Highlights: corner unit with cross ventilation; Vastu-compliant layout. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-025",
+    "title": "2 BHK Apartment in Kharadi",
+    "locality": "Kharadi",
+    "price_inr": 12600000,
+    "bhk": 2,
+    "area_sqft": 1125,
+    "floor": 4,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "indoor games room",
+      "co-working lounge",
+      "rainwater harvesting",
+      "gym",
+      "solar water heating",
+      "senior citizen garden",
+      "24x7 security"
+    ],
+    "possession": "ready to move",
+    "description": "Semi-furnished 2 BHK of 1125 sq ft on floor 4, next to EON IT Park. Highlights: quiet, away from the main road; corner unit with cross ventilation. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-026",
+    "title": "2 BHK Apartment in Aundh",
+    "locality": "Aundh",
+    "price_inr": 12600000,
+    "bhk": 2,
+    "area_sqft": 925,
+    "floor": 9,
+    "parking": false,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "EV charging",
+      "children's play area",
+      "pet park",
+      "power backup",
+      "solar water heating"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Fully furnished 2 BHK of 925 sq ft on floor 9, near Westend Mall. Highlights: quiet, away from the main road; large utility area. Status: under construction - possession Jun 2027. No dedicated car parking; open street parking only."
+  },
+  {
+    "id": "PL-027",
+    "title": "4 BHK Villa in Hadapsar",
+    "locality": "Hadapsar",
+    "price_inr": 14600000,
+    "bhk": 4,
+    "area_sqft": 2025,
+    "floor": 0,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "solar water heating",
+      "24x7 security",
+      "gym",
+      "indoor games room",
+      "power backup",
+      "clubhouse"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Fully furnished 4 BHK independent villa of 2025 sq ft, near Magarpatta City. Highlights: quiet, away from the main road; modular kitchen with chimney. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-028",
+    "title": "3 BHK Apartment in Viman Nagar",
+    "locality": "Viman Nagar",
+    "price_inr": 22100000,
+    "bhk": 3,
+    "area_sqft": 1610,
+    "floor": 5,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "gym",
+      "swimming pool",
+      "solar water heating",
+      "pet park",
+      "clubhouse",
+      "rainwater harvesting",
+      "senior citizen garden"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Unfurnished 3 BHK of 1610 sq ft on floor 5, close to Symbiosis campus. Highlights: wooden flooring in the master bedroom; pet-friendly society. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-029",
+    "title": "1 BHK Apartment in Baner",
+    "locality": "Baner",
+    "price_inr": 6900000,
+    "bhk": 1,
+    "area_sqft": 560,
+    "floor": 18,
+    "parking": false,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "senior citizen garden",
+      "indoor games room",
+      "gym",
+      "power backup",
+      "children's play area"
+    ],
+    "possession": "ready to move",
+    "description": "Unfurnished 1 BHK of 560 sq ft on floor 18, minutes from Mumbai-Bangalore Highway. Highlights: quiet, away from the main road; Vastu-compliant layout. Status: ready to move. No dedicated car parking; open street parking only."
+  },
+  {
+    "id": "PL-030",
+    "title": "1 BHK Apartment in Wakad",
+    "locality": "Wakad",
+    "price_inr": 6000000,
+    "bhk": 1,
+    "area_sqft": 650,
+    "floor": 14,
+    "parking": null,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "senior citizen garden",
+      "children's play area",
+      "clubhouse",
+      "indoor games room"
+    ],
+    "possession": "ready to move",
+    "description": "Fully furnished 1 BHK of 650 sq ft on floor 14, near Phoenix Mall of the Millennium. Highlights: society with low maintenance charges; east-facing with good morning light. Status: ready to move. Parking details to be confirmed with the society."
+  },
+  {
+    "id": "PL-031",
+    "title": "4 BHK Villa in Hinjewadi",
+    "locality": "Hinjewadi",
+    "price_inr": 17800000,
+    "bhk": 4,
+    "area_sqft": 2375,
+    "floor": 0,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "clubhouse",
+      "indoor games room",
+      "pet park",
+      "swimming pool",
+      "lift"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Unfurnished 4 BHK independent villa of 2375 sq ft, walking distance to Phase 1 IT Park. Highlights: east-facing with good morning light; garden-facing living room. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-032",
+    "title": "3 BHK Apartment in Kharadi",
+    "locality": "Kharadi",
+    "price_inr": 15400000,
+    "bhk": 3,
+    "area_sqft": 1405,
+    "floor": 17,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "gym",
+      "co-working lounge",
+      "children's play area",
+      "lift"
+    ],
+    "possession": "ready to move",
+    "description": "Semi-furnished 3 BHK of 1405 sq ft on floor 17, next to EON IT Park. Highlights: wooden flooring in the master bedroom; modular kitchen with chimney. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-033",
+    "title": "1 BHK Apartment in Aundh",
+    "locality": "Aundh",
+    "price_inr": 9600000,
+    "bhk": 1,
+    "area_sqft": 650,
+    "floor": 12,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "gym",
+      "swimming pool",
+      "24x7 security",
+      "clubhouse",
+      "EV charging"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Fully furnished 1 BHK of 650 sq ft on floor 12, on a quiet lane off ITI Road. Highlights: modular kitchen with chimney; east-facing with good morning light. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-034",
+    "title": "2 BHK Apartment in Hadapsar",
+    "locality": "Hadapsar",
+    "price_inr": 8000000,
+    "bhk": 2,
+    "area_sqft": 1010,
+    "floor": 7,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "rainwater harvesting",
+      "swimming pool",
+      "lift",
+      "EV charging",
+      "children's play area",
+      "24x7 security",
+      "gym"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Fully furnished 2 BHK of 1010 sq ft on floor 7, near Magarpatta City. Highlights: large utility area; society with low maintenance charges. Status: under construction - possession Dec 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-035",
+    "title": "2 BHK Apartment in Viman Nagar",
+    "locality": "Viman Nagar",
+    "price_inr": 11800000,
+    "bhk": 2,
+    "area_sqft": 885,
+    "floor": 10,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "power backup",
+      "co-working lounge",
+      "swimming pool",
+      "pet park",
+      "24x7 security",
+      "rainwater harvesting",
+      "solar water heating"
+    ],
+    "possession": "resale - ready to move",
+    "description": "Semi-furnished 2 BHK of 885 sq ft on floor 10, 10 minutes from Pune Airport. Highlights: quiet, away from the main road; society with low maintenance charges. Status: resale - ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-036",
+    "title": "2 BHK Apartment in Baner",
+    "locality": "Baner",
+    "price_inr": 12000000,
+    "bhk": 2,
+    "area_sqft": 945,
+    "floor": 7,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "co-working lounge",
+      "pet park",
+      "clubhouse",
+      "EV charging",
+      "solar water heating",
+      "24x7 security"
+    ],
+    "possession": "ready to move",
+    "description": "Semi-furnished 2 BHK of 945 sq ft on floor 7, near Balewadi High Street. Highlights: society with low maintenance charges; recently repainted. Status: ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-037",
+    "title": "2 BHK Apartment in Wakad",
+    "locality": "Wakad",
+    "price_inr": 10600000,
+    "bhk": 2,
+    "area_sqft": 1145,
+    "floor": 3,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "jogging track",
+      "senior citizen garden",
+      "solar water heating",
+      "co-working lounge",
+      "children's play area"
+    ],
+    "possession": "resale - ready to move",
+    "description": "Unfurnished 2 BHK of 1145 sq ft on floor 3, easy access to Hinjewadi IT Park. Highlights: recently repainted; garden-facing living room. Status: resale - ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-038",
+    "title": "2 BHK Apartment in Hinjewadi",
+    "locality": "Hinjewadi",
+    "price_inr": 7300000,
+    "bhk": 2,
+    "area_sqft": 1020,
+    "floor": 3,
+    "parking": true,
+    "furnishing": "unfurnished",
+    "amenities": [
+      "co-working lounge",
+      "24x7 security",
+      "children's play area",
+      "indoor games room"
+    ],
+    "possession": "under construction - possession Jun 2027",
+    "description": "Unfurnished 2 BHK of 1020 sq ft on floor 3, walking distance to Phase 1 IT Park. Highlights: large balcony with hill view; east-facing with good morning light. Status: under construction - possession Jun 2027. Covered car parking included."
+  },
+  {
+    "id": "PL-039",
+    "title": "1 BHK Apartment in Wakad (higher floor)",
+    "locality": "Wakad",
+    "price_inr": 5000000,
+    "bhk": 1,
+    "area_sqft": 565,
+    "floor": 15,
+    "parking": true,
+    "furnishing": "semi-furnished",
+    "amenities": [
+      "indoor games room",
+      "24x7 security",
+      "swimming pool",
+      "children's play area"
+    ],
+    "possession": "resale - ready to move",
+    "description": "Semi-furnished 1 BHK of 565 sq ft on floor 15, close to Dange Chowk. Highlights: corner unit with cross ventilation; society with low maintenance charges. Status: resale - ready to move. Covered car parking included."
+  },
+  {
+    "id": "PL-040",
+    "title": "1 BHK Apartment in Wakad (higher floor)",
+    "locality": "Wakad",
+    "price_inr": 5200000,
+    "bhk": 1,
+    "area_sqft": 675,
+    "floor": 4,
+    "parking": true,
+    "furnishing": "fully furnished",
+    "amenities": [
+      "solar water heating",
+      "co-working lounge",
+      "rainwater harvesting",
+      "EV charging",
+      "children's play area"
+    ],
+    "possession": "under construction - possession Dec 2027",
+    "description": "Fully furnished 1 BHK of 675 sq ft on floor 4, near Phoenix Mall of the Millennium. Highlights: large balcony with hill view; wooden flooring in the master bedroom. Status: under construction - possession Dec 2027. Covered car parking included."
+  }
+]
