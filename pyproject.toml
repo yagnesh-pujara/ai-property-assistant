@@ -1,4 +1,5 @@
 [tool.pytest.ini_options]
+filterwarnings = ["ignore::DeprecationWarning:langsmith.*"]
 testpaths = ["tests"]
 pythonpath = ["."]
 markers = [
