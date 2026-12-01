@@ -17,3 +17,11 @@ def db_conn():
         conn.rollback()
         conn.execute(f"TRUNCATE {', '.join(APP_TABLES)} RESTART IDENTITY CASCADE")
         conn.commit()
+
+@pytest.fixture
+def ingested_conn(db_conn):
+    """Test database with all listings and documents loaded."""
+    from app.ingest import ingest_all
+
+    ingest_all(db_conn)
+    return db_conn

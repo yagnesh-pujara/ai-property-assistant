@@ -1,3 +1,5 @@
+from itertools import pairwise
+
 from app.chunking import chunk_document, format_inr, listing_card
 
 SHORT_DOC = """# Viewing Policy
@@ -41,7 +43,7 @@ def test_long_section_splits_with_overlap():
     words = [f"w{i}" for i in range(1000)]
     chunks = chunk_document("# Long\n\n" + " ".join(words), "long.md")
     assert len(chunks) >= 3
-    for first, second in zip(chunks, chunks[1:]):
+    for first, second in pairwise(chunks):
         assert first.text.split()[-38:] == second.text.split()[:38]
     # nothing lost: the last word is in the last chunk
     assert chunks[-1].text.split()[-1] == "w999"

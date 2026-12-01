@@ -17,7 +17,7 @@ class Chunk:
 
 
 def make_hash(source_id: str, heading: str, text: str) -> str:
-    return hashlib.sha256(f"{source_id}|{heading}|{text}".encode("utf-8")).hexdigest()
+    return hashlib.sha256(f"{source_id}|{heading}|{text}".encode()).hexdigest()
 
 
 def _split_sections(text: str) -> list[tuple[str, str]]:
